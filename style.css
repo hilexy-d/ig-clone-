@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    border-bottom: 1px solid rgb(203, 202, 202);
+}
+.main-details{
+    padding: 50px 60px;
+}
+.main-info{
+    text-align: center;
+    padding-left: 70px;
+    padding-top: 30px;
+    width: 70%;
+}
+.main-info > p{
+    font-size: 30px;
+    line-height: 1.7em;
+}
+.main-info img{
+    width: 400px;
+    
+}
+.line{
+    border-bottom: none;
+    border-top: none;
+    border-right: none;
+    border-left: 2px solid rgb(216, 216, 216);
+
+}
+.sign-in-form > input, .sign-in-form > button{
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 18px 15px;
+}
+.icon-logo i{
+    font-size: 4em;
+}
+.form-details{
+    padding-left: 20px;
+    /* width: 45px; */
+}
